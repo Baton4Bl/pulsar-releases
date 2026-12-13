@@ -1,21 +1,20 @@
 <div align="center">
 
-<img src="assets/logo.png" width="128" alt="Pulsar">
+<img src="assets/banner.png" alt="Pulsar: проверка и уход за компьютером на Windows">
 
-# Pulsar
+<br>
 
-**Программа для проверки и ухода за компьютером на Windows. Один файл, ставить не нужно.**
+<a href="https://github.com/Baton4Bl/pulsar-releases/raw/main/Pulsar.exe"><img src="assets/btn-dl.png" height="52" alt="Скачать Pulsar.exe"></a>
+&nbsp;
+<a href="https://pulsar.wisp.uno"><img src="assets/btn-site.png" height="52" alt="Сайт"></a>
+&nbsp;
+<a href="https://discord.gg/EDJ5csV7hh"><img src="assets/btn-dc.png" height="52" alt="Discord"></a>
 
-[![Версия](https://img.shields.io/badge/версия-18.3-ff8a3d?style=for-the-badge)](https://github.com/Baton4Bl/pulsar-releases/raw/main/Pulsar.exe)
-[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white)](#установка)
-[![Бесплатно](https://img.shields.io/badge/бесплатно-3fb950?style=for-the-badge)](#вопросы)
-[![Discord](https://img.shields.io/badge/Discord-сервер-5865f2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/EDJ5csV7hh)
-
-### [Скачать Pulsar.exe](https://github.com/Baton4Bl/pulsar-releases/raw/main/Pulsar.exe) · [Сайт](https://pulsar.wisp.uno) · [Discord](https://discord.gg/EDJ5csV7hh)
-
-<img src="screens/01-live-pc.png" width="860" alt="Живой ПК: схема компьютера с температурами и вентиляторами">
+<sub>Версия 18.3 · Windows 10 и 11 · бесплатно</sub>
 
 </div>
+
+> Это запасная страница Pulsar. Основной сайт: [pulsar.wisp.uno](https://pulsar.wisp.uno). Если он у вас не открывается, скачивайте программу отсюда: здесь лежит та же версия.
 
 ## Что это
 
